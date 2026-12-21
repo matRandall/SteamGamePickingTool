@@ -1,6 +1,6 @@
 # Steam Game Optimiser
 
-A Python-based tool for analysing a personal Steam library and helping gamers with limited free time decide what to play next. The project combines personal playtime, critic and player review scores, and estimated game completion times into a single dataset.
+A Python-based tool for analysing a personal Steam library and helping gamers with limited free time decide what to play next. The project combines personal playtime, metacritic scores, steam player review scores, and estimated game completion times into a single dataset.
 
 ## Features
 
